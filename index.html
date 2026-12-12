@@ -102,6 +102,7 @@
   th{position:sticky;top:0;background:var(--card);text-align:left;font:600 .85rem system-ui,sans-serif;color:var(--muted);padding:10px 8px;border-bottom:2px solid var(--line)}
   td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
   td.t{width:76px;white-space:nowrap;font:.9rem system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--accent)}
+  td.gap{opacity:.6;font-style:italic}
   tr:last-child td{border-bottom:0}
 
   /* ---- mobile ---- */
@@ -291,6 +292,19 @@ function setView(v){
   view = v;
   document.querySelectorAll(".tabs [data-view]").forEach(x => x.setAttribute("aria-pressed", x.dataset.view === v));
 }
+// Gemini sometimes leaves a translated line empty. Show the English text for that line
+// (same time as the original) so the subtitle never goes blank. Returns how many lines were filled.
+function fillGaps(d){
+  d.gaps = 0;
+  if (!d.translated || !d.original || d.translated.length !== d.original.length) return 0;
+  d.translated.forEach((l, i) => {
+    const o = d.original[i];
+    if (!(l.text || "").trim() && (o.text || "").trim()){
+      l.text = o.text; l.gap = true; d.gaps++;
+    }
+  });
+  return d.gaps;
+}
 function paintTable(){
   const box = $("#text"); box.textContent = "";
   const table = document.createElement("table");
@@ -303,6 +317,7 @@ function paintTable(){
     const tr = body.insertRow();
     const t = tr.insertCell(); t.className = "t"; t.textContent = l.time;
     const x = tr.insertCell(); x.textContent = l.text; x.dir = "auto";
+    if (l.gap) x.className = "gap";
   }
   box.append(table);
 }
@@ -315,6 +330,8 @@ async function openItem(id){
   setView(data.translated && data.translated.length ? "translated" : "original");
   $("#vtitle").textContent = data.title || "";
   document.title = (data.title || "Saved video") + " - Saved videos";
+  const gaps = fillGaps(data);
+  if (gaps) $("#vmsg").textContent = gaps + " of " + data.translated.length + " lines were not translated by Gemini. English is shown for them (grey in the table). Translate this video again to fix it.";
   paintTable(); showPlayer();
 }
 function showList(){
