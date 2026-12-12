@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:09,000
+This channel got 34 million views on a two-minute Roblox animation. Here's how to make one. Start to finish with no animation software.
+
+2
+00:00:09,000 --> 00:00:16,000
+He's only posted about 30 videos, and he's making between 15 and $20,000 a month.
+
+3
+00:00:16,000 --> 00:00:23,000
+I'm gonna show you exactly how he makes them in only six minutes. And this one, I made it myself.
+
+4
+00:00:23,000 --> 00:00:25,000
+You don't need Roblox Studio or Blender.
+
+5
+00:00:25,000 --> 00:00:32,000
+You need just Claude, ElevenLabs, and the skill I'm gonna show you, so you can copy along. Let's get into it.
+
+6
+00:00:32,000 --> 00:00:36,000
+First, why do his videos blow up? Look at his early ones.
+
+7
+00:00:36,000 --> 00:00:43,000
+30 second clips, I became a pirate, I spawned in ancient Egypt, most of them stayed under 2 million views.
+
+8
+00:00:43,000 --> 00:00:47,000
+Then, at the end of October, he changed one thing.
+
+9
+00:00:47,000 --> 00:00:54,000
+Every video became a world with one strange rule. Don't cross the blue line. The ocean pulls back.
+
+10
+00:00:54,000 --> 00:01:03,000
+About two minutes long, one emoji in the title. And every big hit since then is that format. So that's the format we're going to copy.
+
+11
+00:01:03,000 --> 00:01:07,000
+And the skill already knows it. Step 1. Upload the skill and generate your story.
+
+12
+00:01:07,000 --> 00:01:12,000
+First, download the skill file from the link in the description.
+
+13
+00:01:12,000 --> 00:01:20,000
+Now, click the plus icon in the chat box and upload the file you just downloaded. Next, tell Claude to run the skill.
+
+14
+00:01:20,000 --> 00:01:23,000
+If it fails, just copy the error and tell Claude to fix it.
+
+15
+00:01:23,000 --> 00:01:29,000
+Claude starts by generating video title ideas, each with a short summary. See this?
+
+16
+00:01:29,000 --> 00:01:38,000
+World stories, about two minutes in this world, the exact format we just talked about. Read them and choose the one you like the most.
+
+17
+00:01:38,000 --> 00:01:42,000
+Hmm, I'll choose this one. Every kid gets one key.
+
+18
+00:01:42,000 --> 00:01:46,000
+Once you select your title, Claude writes a complete script for your video.
+
+19
+00:01:46,000 --> 00:01:51,000
+As you can see here, then Claude asks for your approval.
+
+20
+00:01:51,000 --> 00:01:58,000
+Review it and if you like the script, approve it. Step 2. Now we need a voiceover.
+
+21
+00:01:58,000 --> 00:02:00,000
+We'll do that with ElevenLabs.
+
+22
+00:02:00,000 --> 00:02:07,000
+Take the script, go to ElevenLabs, open Text to Speech, select a voice, and paste the script into the text box.
+
+23
+00:02:07,000 --> 00:02:11,000
+Here's a trick, click Auto Tag.
+
+24
+00:02:11,000 --> 00:02:19,000
+It adds little emotion cues, a whisper here, a chuckle there, so it sounds like a storyteller, not a robot. Now hit Generate.
+
+25
+00:02:19,000 --> 00:02:24,000
+Once the voiceover is ready, download the audio file and go back to Claude.
+
+26
+00:02:24,000 --> 00:02:29,000
+Upload the voice over directly into the chat, and that's about it!
+
+27
+00:02:29,000 --> 00:02:33,000
+Step three, create the characters and build the storyboard.
+
+28
+00:02:33,000 --> 00:02:42,000
+Once you upload the audio, Claude listens to the voiceover and times every single word. Then it builds your cast. Here's mine.
+
+29
+00:02:42,000 --> 00:02:46,000
+Me, Nell with her gold key, Bram, Pip, and Grandpa.
+
+30
+00:02:46,000 --> 00:02:54,000
+Every character also gets a face sheet so their expressions stay the same in every shot. Next, the storyboard.
+
+31
+00:02:54,000 --> 00:03:01,000
+One frame for every shot. My two-minute story has 87 shots. A new shot on almost every sentence.
+
+32
+00:03:01,000 --> 00:03:06,000
+That's what keeps people watching. Now, before we render, we preview.
+
+33
+00:03:06,000 --> 00:03:13,000
+Rendering takes time and Claude usage, and we don't want to spend that for nothing. So, go through the storyboard.
+
+34
+00:03:13,000 --> 00:03:20,000
+If anything looks bad to you, a character in the wrong place, or a face that doesn't fit, simply tell Claude to fix it.
+
+35
+00:03:20,000 --> 00:03:22,000
+When it looks right, type render.
+
+36
+00:03:22,000 --> 00:03:30,000
+Claude reviews all the details one more time and renders the video right on your computer. No Roblox Studio, no Blender.
+
+37
+00:03:30,000 --> 00:03:32,000
+Every frame is built in code.
+
+38
+00:03:32,000 --> 00:03:40,000
+Mine took about 10 minutes, and then you get the final video. Now, let's take a look at the result together.
+
+39
+00:03:40,000 --> 00:03:48,000
+In this world, every kid gets one key when they turn ten. And every key opens one door in town.
+
+40
+00:03:48,000 --> 00:03:52,000
+You see, whatever is behind your door is yours for life.
+
+41
+00:03:52,000 --> 00:03:56,000
+Bram's key opens the bakery, so he gets free bread forever.
+
+42
+00:03:56,000 --> 00:04:04,000
+Pip's key opens the clock tower, so she winds it every night. And Nell's key is gold. It opens the great gate of the castle.
+
+43
+00:04:04,000 --> 00:04:12,000
+And there's only one rule. Only you can turn your key. But here's the weird part. Nobody knows who made the locks.
+
+44
+00:04:12,000 --> 00:04:15,000
+They were here before the town. Me?
+
+45
+00:04:15,000 --> 00:04:21,000
+When I turned ten, the mayor gave me a tiny iron key, and it opened the broom cupboard in the castle wall.
+
+46
+00:04:21,000 --> 00:04:28,000
+Inside, there are three brooms, one bucket, and a draft. The cupboard is always cold, even in summer.
+
+47
+00:04:28,000 --> 00:04:35,000
+Nell laughed so hard she dropped her gold key. She calls me Mop. Now everyone calls me Mop.
+
+48
+00:04:35,000 --> 00:04:41,000
+Just look at how beautifully everything has come together. And that's the entire workflow.
+
+49
+00:04:41,000 --> 00:04:50,000
+We used Claude to develop the story, ElevenLabs to create the voiceover, and the animation skill to turn everything into a finished Roblox video.
+
+50
+00:04:50,000 --> 00:04:56,000
+If you're interested in how I made this video, check out my other video that shows how to turn Claude into a motion designer.
+
+51
+00:04:56,000 --> 00:05:01,000
+If you found this tutorial helpful, hit like and subscribe for more AI tutorials.
+
+52
+00:05:01,000 --> 00:05:05,000
+Let me know in the comments what you want to see in the next one.
