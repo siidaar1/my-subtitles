@@ -1,0 +1,2967 @@
+1
+00:00:00,000 --> 00:00:02,000
+What's the easiest way for beginners
+
+2
+00:00:02,000 --> 00:00:04,000
+to make money online using AI?
+
+3
+00:00:04,000 --> 00:00:05,000
+That's one of the most common
+
+4
+00:00:05,000 --> 00:00:07,000
+questions I get asked every single
+
+5
+00:00:07,000 --> 00:00:08,000
+day, and honestly,
+
+6
+00:00:08,000 --> 00:00:10,000
+when you see what AI can do these
+
+7
+00:00:10,000 --> 00:00:13,000
+days, it's not hard to understand why.
+
+8
+00:00:13,000 --> 00:00:15,000
+I've made videos like this one before,
+
+9
+00:00:15,000 --> 00:00:17,000
+but things are moving so fast,
+
+10
+00:00:17,000 --> 00:00:19,000
+the best opportunities have already changed.
+
+11
+00:00:19,000 --> 00:00:21,000
+So as a millionaire businessman,
+
+12
+00:00:21,000 --> 00:00:23,000
+I'm going to compare all the best ways
+
+13
+00:00:23,000 --> 00:00:25,000
+to make money online with AI right
+
+14
+00:00:25,000 --> 00:00:27,000
+now, starting with the easiest method
+
+15
+00:00:27,000 --> 00:00:29,000
+for beginners, and working our way to
+
+16
+00:00:29,000 --> 00:00:30,000
+the opportunities with the biggest
+
+17
+00:00:30,000 --> 00:00:34,000
+income potential.
+
+18
+00:00:34,000 --> 00:00:36,000
+What if you could make money from
+
+19
+00:00:36,000 --> 00:00:37,000
+YouTube without ever showing your
+
+20
+00:00:37,000 --> 00:00:40,000
+face, filming a video or learning how
+
+21
+00:00:40,000 --> 00:00:42,000
+to edit?
+
+22
+00:00:42,000 --> 00:00:43,000
+with AI.
+
+23
+00:00:43,000 --> 00:00:45,000
+And some people are making an absolute
+
+24
+00:00:45,000 --> 00:00:48,000
+fortune from faceless YouTube channels.
+
+25
+00:00:48,000 --> 00:00:49,000
+Look, I don't agree with the way most
+
+26
+00:00:49,000 --> 00:00:50,000
+people are doing this,
+
+27
+00:00:50,000 --> 00:00:52,000
+but we'll get onto that in a second
+
+28
+00:00:52,000 --> 00:00:54,000
+after I've explained how it works.
+
+29
+00:00:54,000 --> 00:00:57,000
+I watch this channel all the time with
+
+30
+00:00:57,000 --> 00:00:59,000
+It makes mini documentaries about
+
+31
+00:00:59,000 --> 00:01:01,000
+everything from travel to economics.
+
+32
+00:01:01,000 --> 00:01:02,000
+But unlike my channel,
+
+33
+00:01:02,000 --> 00:01:04,000
+there's no one appearing on camera
+
+34
+00:01:04,000 --> 00:01:06,000
+and most people watching have no idea
+
+35
+00:01:06,000 --> 00:01:07,000
+who's behind it.
+
+36
+00:01:07,000 --> 00:01:09,000
+Now, let's say you get 5 million views
+
+37
+00:01:09,000 --> 00:01:12,000
+in a month and YouTube pays you $6 USD
+
+38
+00:01:12,000 --> 00:01:14,000
+for every thousand views,
+
+39
+00:01:14,000 --> 00:01:16,000
+which is about average.
+
+40
+00:01:16,000 --> 00:01:19,000
+That's around $30,000 USD a month from
+
+41
+00:01:19,000 --> 00:01:20,000
+YouTube ads alone.
+
+42
+00:01:20,000 --> 00:01:21,000
+If you make good stuff,
+
+43
+00:01:21,000 --> 00:01:23,000
+getting views like this is actually
+
+44
+00:01:23,000 --> 00:01:24,000
+pretty achievable.
+
+45
+00:01:24,000 --> 00:01:26,000
+The first step is to connect Claude to
+
+46
+00:01:26,000 --> 00:01:27,000
+a tool like Higgsfield.
+
+47
+00:01:27,000 --> 00:01:29,000
+Add custom connector,
+
+48
+00:01:29,000 --> 00:01:34,000
+call it HF and paste this link.
+
+49
+00:01:34,000 --> 00:01:36,000
+And you only have to do this once.
+
+50
+00:01:36,000 --> 00:01:37,000
+In fact, we'll be using this
+
+51
+00:01:37,000 --> 00:01:39,000
+connection again later for some of the
+
+52
+00:01:39,000 --> 00:01:41,000
+other money-making methods.
+
+53
+00:01:41,000 --> 00:01:42,000
+So it's worth getting it all set up.
+
+54
+00:01:42,000 --> 00:01:44,000
+Now for the actual videos,
+
+55
+00:01:44,000 --> 00:01:46,000
+I'd focus on topics that teach people
+
+56
+00:01:46,000 --> 00:01:48,000
+something, but in an entertaining way.
+
+57
+00:01:48,000 --> 00:01:50,000
+It's called edutainment.
+
+58
+00:01:50,000 --> 00:01:52,000
+And I particularly like this content
+
+59
+00:01:52,000 --> 00:01:54,000
+because advertisers are often willing
+
+60
+00:01:54,000 --> 00:01:57,000
+to pay more to reach these curious audiences.
+
+61
+00:01:57,000 --> 00:01:58,000
+As a quick example,
+
+62
+00:01:58,000 --> 00:02:02,000
+let's type in, I want to create a one
+
+63
+00:02:02,000 --> 00:02:07,000
+minute faceless YouTube video about
+
+64
+00:02:07,000 --> 00:02:08,000
+what you should actually do
+
+65
+00:02:08,000 --> 00:02:10,000
+if you win the lottery.
+
+66
+00:02:10,000 --> 00:02:12,000
+I'll add all of the prompts I use in
+
+67
+00:02:12,000 --> 00:02:14,000
+this video to a free cheat sheet down
+
+68
+00:02:14,000 --> 00:02:16,000
+in the description.
+
+69
+00:02:16,000 --> 00:02:17,000
+yourself, feel free.
+
+70
+00:02:17,000 --> 00:02:19,000
+So it's generated the full script for
+
+71
+00:02:19,000 --> 00:02:21,000
+us and then planned out each shot.
+
+72
+00:02:21,000 --> 00:02:22,000
+And then it's asked,
+
+73
+00:02:22,000 --> 00:02:23,000
+would you like to go ahead
+
+74
+00:02:23,000 --> 00:02:26,000
+and generate the full video using Higgsfield?
+
+75
+00:02:26,000 --> 00:02:28,000
+Let's click yes.
+
+76
+00:02:28,000 --> 00:02:29,000
+And it looks like it's already getting
+
+77
+00:02:29,000 --> 00:02:30,000
+to work.
+
+78
+00:02:30,000 --> 00:02:31,000
+If you were doing this properly,
+
+79
+00:02:31,000 --> 00:02:32,000
+then I'd recommend putting in a lot
+
+80
+00:02:32,000 --> 00:02:34,000
+more thought to it.
+
+81
+00:02:34,000 --> 00:02:37,000
+Okay.
+
+82
+00:02:37,000 --> 00:02:42,000
+You beat odds of nearly 300 million to one.
+
+83
+00:02:42,000 --> 00:02:45,000
+The next 48 hours decide if it was
+
+84
+00:02:45,000 --> 00:02:46,000
+worth it.
+
+85
+00:02:46,000 --> 00:02:48,000
+Say your jackpot is
+
+86
+00:02:48,000 --> 00:02:51,000
+$1,000,000,000 USD.
+
+87
+00:02:51,000 --> 00:02:54,000
+Beating the odds was the easy part.
+
+88
+00:02:54,000 --> 00:02:56,000
+Still being rich in 10 years.
+
+89
+00:02:56,000 --> 00:02:57,000
+That part is on you.
+
+90
+00:02:57,000 --> 00:02:59,000
+Seeing as we gave it the most basic
+
+91
+00:02:59,000 --> 00:03:01,000
+instructions, and this is our first
+
+92
+00:03:01,000 --> 00:03:03,000
+attempt, that is pretty impressive.
+
+93
+00:03:03,000 --> 00:03:06,000
+So how easy is it to make a faceless
+
+94
+00:03:06,000 --> 00:03:08,000
+channel for learning curve?
+
+95
+00:03:08,000 --> 00:03:10,000
+I'm going to say one to three days.
+
+96
+00:03:10,000 --> 00:03:13,000
+You've just seen how quickly we made a video.
+
+97
+00:03:13,000 --> 00:03:16,000
+So the tools take hardly any time to learn.
+
+98
+00:03:16,000 --> 00:03:19,000
+For AI does, I'd say 90%.
+
+99
+00:03:19,000 --> 00:03:22,000
+Your 10% is choosing what to make,
+
+100
+00:03:22,000 --> 00:03:23,000
+checking it's accurate and making sure
+
+101
+00:03:23,000 --> 00:03:25,000
+each video is actually worth watching.
+
+102
+00:03:25,000 --> 00:03:27,000
+For startup capital,
+
+103
+00:03:27,000 --> 00:03:29,000
+we use Claude's Opus 5.5 on Claude's
+
+104
+00:03:29,000 --> 00:03:32,000
+Pro tier, which is about $20 USD a month.
+
+105
+00:03:32,000 --> 00:03:34,000
+And then Higgsfield Ultra plan,
+
+106
+00:03:34,000 --> 00:03:37,000
+which is around $129 USD a month
+
+107
+00:03:37,000 --> 00:03:38,000
+before any discounts.
+
+108
+00:03:38,000 --> 00:03:41,000
+So let's estimate around $150 USD a
+
+109
+00:03:41,000 --> 00:03:43,000
+month in total for creating AI
+
+110
+00:03:43,000 --> 00:03:45,000
+faceless YouTube videos.
+
+111
+00:03:45,000 --> 00:03:47,000
+This is going to be the highest number
+
+112
+00:03:47,000 --> 00:03:49,000
+on the board.
+
+113
+00:03:49,000 --> 00:03:51,000
+The tool stack, which is how many
+
+114
+00:03:51,000 --> 00:03:54,000
+tools you actually need to use is just two.
+
+115
+00:03:54,000 --> 00:03:56,000
+And finally, competition.
+
+116
+00:03:56,000 --> 00:03:59,000
+This is actually pretty high at the moment.
+
+117
+00:03:59,000 --> 00:04:01,000
+Faceless Channels have been around for
+
+118
+00:04:01,000 --> 00:04:03,000
+years, and now that AI has made them
+
+119
+00:04:03,000 --> 00:04:05,000
+easier, loads of people are doing it.
+
+120
+00:04:05,000 --> 00:04:06,000
+The original faceless channels ran
+
+121
+00:04:06,000 --> 00:04:07,000
+entirely by humans,
+
+122
+00:04:07,000 --> 00:04:09,000
+such as Fern, are even getting annoyed
+
+123
+00:04:09,000 --> 00:04:11,000
+because the overall quality of the
+
+124
+00:04:11,000 --> 00:04:12,000
+videos are dropping,
+
+125
+00:04:12,000 --> 00:04:14,000
+and I 100% agree with them.
+
+126
+00:04:14,000 --> 00:04:17,000
+So, if you do try this money-making
+
+127
+00:04:17,000 --> 00:04:18,000
+method, check for accuracy
+
+128
+00:04:18,000 --> 00:04:20,000
+and make something original,
+
+129
+00:04:20,000 --> 00:04:25,000
+and don't produce AI slob.
+
+130
+00:04:25,000 --> 00:04:27,000
+Imagine having your own online shop
+
+131
+00:04:27,000 --> 00:04:28,000
+selling all sorts of different
+
+132
+00:04:28,000 --> 00:04:30,000
+products without ever buying
+
+133
+00:04:30,000 --> 00:04:32,000
+or shipping a single one yourself.
+
+134
+00:04:32,000 --> 00:04:35,000
+That's exactly how print-on-demand works.
+
+135
+00:04:35,000 --> 00:04:36,000
+You can sell products you never
+
+136
+00:04:36,000 --> 00:04:37,000
+physically touch.
+
+137
+00:04:37,000 --> 00:04:39,000
+You come up with a design,
+
+138
+00:04:39,000 --> 00:04:40,000
+put it on things like T-shirts,
+
+139
+00:04:40,000 --> 00:04:42,000
+mugs, and posters, and list them for
+
+140
+00:04:42,000 --> 00:04:43,000
+sale online.
+
+141
+00:04:43,000 --> 00:04:44,000
+When someone buys one,
+
+142
+00:04:44,000 --> 00:04:46,000
+another company prints it
+
+143
+00:04:46,000 --> 00:04:47,000
+and ships it straight to your customer.
+
+144
+00:04:47,000 --> 00:04:50,000
+You only pay for the product once it's
+
+145
+00:04:50,000 --> 00:04:51,000
+sold, and you keep the difference.
+
+146
+00:04:51,000 --> 00:04:54,000
+Now, step one is to find a niche where
+
+147
+00:04:54,000 --> 00:04:56,000
+people are already spending money.
+
+148
+00:04:56,000 --> 00:04:58,000
+My son's girlfriend has been trying to
+
+149
+00:04:58,000 --> 00:05:00,000
+persuade him to get a dog recently,
+
+150
+00:05:00,000 --> 00:05:01,000
+and I know how much people love
+
+151
+00:05:01,000 --> 00:05:03,000
+spending money on their pets.
+
+152
+00:05:03,000 --> 00:05:04,000
+Look at this shop here,
+
+153
+00:05:04,000 --> 00:05:05,000
+for example.
+
+154
+00:05:05,000 --> 00:05:06,000
+They're selling all of these
+
+155
+00:05:06,000 --> 00:05:08,000
+pet-related T-shirts,
+
+156
+00:05:08,000 --> 00:05:11,000
+and they've made over 33,000 sales in
+
+157
+00:05:11,000 --> 00:05:12,000
+four years.
+
+158
+00:05:12,000 --> 00:05:14,000
+Now, if each T-shirt sells for
+
+159
+00:05:14,000 --> 00:05:20,000
+$25 USD, that's $825,000 USD in sales.
+
+160
+00:05:20,000 --> 00:05:22,000
+Now, we could make something similar,
+
+161
+00:05:22,000 --> 00:05:23,000
+but for this example,
+
+162
+00:05:23,000 --> 00:05:24,000
+I wanna try something a little
+
+163
+00:05:24,000 --> 00:05:26,000
+different, posters.
+
+164
+00:05:26,000 --> 00:05:27,000
+I've actually made a whole video
+
+165
+00:05:27,000 --> 00:05:29,000
+before where I tried selling
+
+166
+00:05:29,000 --> 00:05:31,000
+motivational posters online,
+
+167
+00:05:31,000 --> 00:05:32,000
+and it went pretty well.
+
+168
+00:05:32,000 --> 00:05:34,000
+So this time, let's see if we can make
+
+169
+00:05:34,000 --> 00:05:36,000
+some dog posters.
+
+170
+00:05:36,000 --> 00:05:38,000
+Step two is to make our designs.
+
+171
+00:05:38,000 --> 00:05:42,000
+So let's type, using Higgsfield,
+
+172
+00:05:42,000 --> 00:05:46,000
+create a print-ready poster featuring
+
+173
+00:05:46,000 --> 00:05:49,000
+a dash hound set against a solid
+
+174
+00:05:49,000 --> 00:05:51,000
+cream-colored background.
+
+175
+00:05:51,000 --> 00:05:53,000
+And there it is, look at that.
+
+176
+00:05:53,000 --> 00:05:55,000
+That's actually really nice.
+
+177
+00:05:55,000 --> 00:05:56,000
+If my son does end up getting
+
+178
+00:05:56,000 --> 00:05:58,000
+that dog, I might have to make him one
+
+179
+00:05:58,000 --> 00:06:00,000
+of these posters for his wall.
+
+180
+00:06:00,000 --> 00:06:03,000
+Right, let's try a few more breeds.
+
+181
+00:06:03,000 --> 00:06:07,000
+Golden Retriever, a Border Collie,
+
+182
+00:06:07,000 --> 00:06:09,000
+and a French Bulldog.
+
+183
+00:06:09,000 --> 00:06:10,000
+And just like that,
+
+184
+00:06:10,000 --> 00:06:12,000
+we've got a whole collection of
+
+185
+00:06:12,000 --> 00:06:14,000
+posters without drawing a single thing.
+
+186
+00:06:14,000 --> 00:06:16,000
+Step three is to upload our designs to
+
+187
+00:06:16,000 --> 00:06:18,000
+a site like this,
+
+188
+00:06:18,000 --> 00:06:19,000
+which will handle all the printing
+
+189
+00:06:19,000 --> 00:06:20,000
+and shipping for us.
+
+190
+00:06:20,000 --> 00:06:21,000
+As a side note,
+
+191
+00:06:21,000 --> 00:06:22,000
+throughout this video,
+
+192
+00:06:22,000 --> 00:06:23,000
+I'll be showing you different tools
+
+193
+00:06:23,000 --> 00:06:24,000
+you can use.
+
+194
+00:06:24,000 --> 00:06:26,000
+These are just some of the ones I've
+
+195
+00:06:26,000 --> 00:06:28,000
+used myself, but there are plenty of
+
+196
+00:06:28,000 --> 00:06:29,000
+alternatives out there.
+
+197
+00:06:29,000 --> 00:06:30,000
+So don't get too caught up in
+
+198
+00:06:30,000 --> 00:06:32,000
+which tools I use.
+
+199
+00:06:32,000 --> 00:06:33,000
+As long as you start making money,
+
+200
+00:06:33,000 --> 00:06:35,000
+that's all I care about.
+
+201
+00:06:35,000 --> 00:06:38,000
+Now we can choose our poster sizes,
+
+202
+00:06:38,000 --> 00:06:39,000
+and it even creates these
+
+203
+00:06:39,000 --> 00:06:41,000
+realistic-looking product photos
+
+204
+00:06:41,000 --> 00:06:43,000
+so the customer can see what our
+
+205
+00:06:43,000 --> 00:06:45,000
+designs look like on their wall.
+
+206
+00:06:45,000 --> 00:06:47,000
+Then finally, step four is to connect
+
+207
+00:06:47,000 --> 00:06:48,000
+it to a marketplace like Etsy.
+
+208
+00:06:48,000 --> 00:06:51,000
+And whenever anyone places an order,
+
+209
+00:06:51,000 --> 00:06:52,000
+your chosen print-on-demand company
+
+210
+00:06:52,000 --> 00:06:54,000
+prints and ships a poster straight to
+
+211
+00:06:54,000 --> 00:06:56,000
+them, and you never have to touch a thing.
+
+212
+00:06:56,000 --> 00:06:58,000
+Just make sure you disclose
+
+213
+00:06:58,000 --> 00:07:00,000
+that AI helped create the designs.
+
+214
+00:07:00,000 --> 00:07:01,000
+I always think it's best to be open
+
+215
+00:07:01,000 --> 00:07:03,000
+and honest about these things,
+
+216
+00:07:03,000 --> 00:07:04,000
+especially since some people prefer
+
+217
+00:07:04,000 --> 00:07:07,000
+artwork that's been created by a real artist.
+
+218
+00:07:07,000 --> 00:07:09,000
+So how easy is print-on-demand?
+
+219
+00:07:09,000 --> 00:07:12,000
+For LearningCurve, I'm gonna say about
+
+220
+00:07:12,000 --> 00:07:13,000
+one week.
+
+221
+00:07:13,000 --> 00:07:15,000
+You've seen how simple the tools are.
+
+222
+00:07:15,000 --> 00:07:16,000
+What takes a bit longer is setting up
+
+223
+00:07:16,000 --> 00:07:18,000
+your shop properly and figuring out
+
+224
+00:07:18,000 --> 00:07:20,000
+which designs people actually want to buy.
+
+225
+00:07:20,000 --> 00:07:23,000
+AI does, I'd say, 80%.
+
+226
+00:07:23,000 --> 00:07:25,000
+Your main job is coming up with the
+
+227
+00:07:25,000 --> 00:07:27,000
+product ideas, getting them seen,
+
+228
+00:07:27,000 --> 00:07:29,000
+and adapting as you go.
+
+229
+00:07:29,000 --> 00:07:30,000
+For startup capital,
+
+230
+00:07:30,000 --> 00:07:33,000
+around $59 USD a month for the
+
+231
+00:07:33,000 --> 00:07:34,000
+Higgsfield Plus plan.
+
+232
+00:07:34,000 --> 00:07:36,000
+Claude's free version is more than
+
+233
+00:07:36,000 --> 00:07:37,000
+enough for this.
+
+234
+00:07:37,000 --> 00:07:38,000
+Most print-on-demand platforms offer
+
+235
+00:07:38,000 --> 00:07:40,000
+free plans to get started,
+
+236
+00:07:40,000 --> 00:07:43,000
+and Etsy charges just 20 cents per listing.
+
+237
+00:07:43,000 --> 00:07:46,000
+And the tool stack is four.
+
+238
+00:07:46,000 --> 00:07:47,000
+Finally, competition.
+
+239
+00:07:47,000 --> 00:07:51,000
+I'd say high, because print-on-demand
+
+240
+00:07:51,000 --> 00:07:53,000
+is so easy to get started with.
+
+241
+00:07:53,000 --> 00:07:54,000
+There are already loads of people
+
+242
+00:07:54,000 --> 00:07:56,000
+selling T-shirts,
+
+243
+00:07:56,000 --> 00:07:57,000
+posters, and all sorts of other things online.
+
+244
+00:07:57,000 --> 00:08:00,000
+So the more specific your designs are,
+
+245
+00:08:00,000 --> 00:08:01,000
+The easier it is to stand out from
+
+246
+00:08:01,000 --> 00:08:05,000
+everyone else.
+
+247
+00:08:05,000 --> 00:08:07,000
+You'd be shocked at just how much
+
+248
+00:08:07,000 --> 00:08:08,000
+money some people are making from
+
+249
+00:08:08,000 --> 00:08:12,000
+selling simple digital products using AI.
+
+250
+00:08:12,000 --> 00:08:14,000
+This can be things like spreadsheets,
+
+251
+00:08:14,000 --> 00:08:15,000
+workbooks, planners,
+
+252
+00:08:15,000 --> 00:08:16,000
+or mini courses.
+
+253
+00:08:16,000 --> 00:08:18,000
+And you don't have to worry about
+
+254
+00:08:18,000 --> 00:08:20,000
+stock manufacturing or shipping.
+
+255
+00:08:20,000 --> 00:08:22,000
+Take this woman, for example.
+
+256
+00:08:22,000 --> 00:08:24,000
+She sells a variety of inexpensive
+
+257
+00:08:24,000 --> 00:08:26,000
+digital products with some costing as
+
+258
+00:08:26,000 --> 00:08:28,000
+little as $27 USD and she says she's
+
+259
+00:08:28,000 --> 00:08:31,000
+generated over $23 USD million.
+
+260
+00:08:31,000 --> 00:08:34,000
+Now, obviously that's an exceptional
+
+261
+00:08:34,000 --> 00:08:36,000
+result and she spent years building
+
+262
+00:08:36,000 --> 00:08:38,000
+her business, but it shows you just
+
+263
+00:08:38,000 --> 00:08:39,000
+how big the opportunity can be.
+
+264
+00:08:39,000 --> 00:08:41,000
+But before you rush off and start
+
+265
+00:08:41,000 --> 00:08:43,000
+selling random digital products,
+
+266
+00:08:43,000 --> 00:08:44,000
+there's something worth bearing in mind.
+
+267
+00:08:44,000 --> 00:08:47,000
+These days, it's incredibly easy to
+
+268
+00:08:47,000 --> 00:08:49,000
+create a basic ebook or PDF using AI.
+
+269
+00:08:49,000 --> 00:08:51,000
+So I wouldn't waste my time selling
+
+270
+00:08:51,000 --> 00:08:53,000
+generic information that people can
+
+271
+00:08:53,000 --> 00:08:54,000
+find anywhere.
+
+272
+00:08:54,000 --> 00:08:56,000
+Instead, I'd focus on products
+
+273
+00:08:56,000 --> 00:08:57,000
+that actually hold someone's hand
+
+274
+00:08:57,000 --> 00:08:59,000
+and help them get something done like
+
+275
+00:08:59,000 --> 00:09:01,000
+interactive workbooks,
+
+276
+00:09:01,000 --> 00:09:03,000
+challenges, and templates they can use
+
+277
+00:09:03,000 --> 00:09:04,000
+straight away.
+
+278
+00:09:04,000 --> 00:09:06,000
+So let's see if we can make one of those.
+
+279
+00:09:06,000 --> 00:09:08,000
+First, we need to find a specific
+
+280
+00:09:08,000 --> 00:09:09,000
+problem worth solving.
+
+281
+00:09:09,000 --> 00:09:11,000
+Now, I recently went to a friend's
+
+282
+00:09:11,000 --> 00:09:13,000
+wedding and it got me thinking about
+
+283
+00:09:13,000 --> 00:09:15,000
+just how much planning goes into the
+
+284
+00:09:15,000 --> 00:09:16,000
+big day.
+
+285
+00:09:16,000 --> 00:09:18,000
+Honestly, there's so much to organize.
+
+286
+00:09:18,000 --> 00:09:19,000
+So why don't we create a wedding
+
+287
+00:09:19,000 --> 00:09:22,000
+planning workbook to help couples keep
+
+288
+00:09:22,000 --> 00:09:25,000
+track of everything?
+
+289
+00:09:25,000 --> 00:09:28,000
+I want to create an interactive
+
+290
+00:09:28,000 --> 00:09:31,000
+wedding planning workbook to sell online.
+
+291
+00:09:31,000 --> 00:09:34,000
+Then write one detailed prompt I can
+
+292
+00:09:34,000 --> 00:09:36,000
+give you to create the finished PDF
+
+293
+00:09:36,000 --> 00:09:39,000
+and spreadsheet using Higgsfield.
+
+294
+00:09:39,000 --> 00:09:40,000
+I thought it was just going to give me
+
+295
+00:09:40,000 --> 00:09:41,000
+a prompt, but it's,
+
+296
+00:09:41,000 --> 00:09:44,000
+it's gone ahead and made the whole thing.
+
+297
+00:09:44,000 --> 00:09:46,000
+Okay.
+
+298
+00:09:46,000 --> 00:09:47,000
+this is very impressive.
+
+299
+00:09:47,000 --> 00:09:49,000
+We've got a contents page here.
+
+300
+00:09:49,000 --> 00:09:51,000
+We've got mood boards,
+
+301
+00:09:51,000 --> 00:09:52,000
+a timeline,
+
+302
+00:09:52,000 --> 00:09:55,000
+checklists, all of the illustrations,
+
+303
+00:09:55,000 --> 00:09:57,000
+you know, that actually looks really
+
+304
+00:09:57,000 --> 00:09:59,000
+professional.
+
+305
+00:09:59,000 --> 00:10:01,000
+that works out how much you've spent
+
+306
+00:10:01,000 --> 00:10:03,000
+and how much you've got left.
+
+307
+00:10:03,000 --> 00:10:04,000
+And I speak from experience
+
+308
+00:10:04,000 --> 00:10:06,000
+when I say weddings can get very
+
+309
+00:10:06,000 --> 00:10:08,000
+expensive if you don't keep track of
+
+310
+00:10:08,000 --> 00:10:09,000
+your spending.
+
+311
+00:10:09,000 --> 00:10:11,000
+And mine was over 20 years ago.
+
+312
+00:10:11,000 --> 00:10:13,000
+Now, obviously, if I was going to sell
+
+313
+00:10:13,000 --> 00:10:15,000
+this, I'll spend some time going
+
+314
+00:10:15,000 --> 00:10:16,000
+through it properly,
+
+315
+00:10:16,000 --> 00:10:17,000
+checking everything works
+
+316
+00:10:17,000 --> 00:10:19,000
+and making sure it's genuinely useful.
+
+317
+00:10:19,000 --> 00:10:21,000
+But once we're happy with the product,
+
+318
+00:10:21,000 --> 00:10:22,000
+the next challenge is getting people
+
+319
+00:10:22,000 --> 00:10:23,000
+to actually buy it.
+
+320
+00:10:23,000 --> 00:10:25,000
+We've got a few options here.
+
+321
+00:10:25,000 --> 00:10:26,000
+We could list it on marketplaces where
+
+322
+00:10:26,000 --> 00:10:28,000
+people can actually discover products
+
+323
+00:10:28,000 --> 00:10:31,000
+like these, or we could create our own
+
+324
+00:10:31,000 --> 00:10:33,000
+simple website and get people to visit
+
+325
+00:10:33,000 --> 00:10:35,000
+it through paid ads or social media.
+
+326
+00:10:35,000 --> 00:10:36,000
+And remember that faceless YouTube
+
+327
+00:10:36,000 --> 00:10:38,000
+method we tried earlier.
+
+328
+00:10:38,000 --> 00:10:40,000
+We could even use the same method to
+
+329
+00:10:40,000 --> 00:10:41,000
+make video sharing wedding planning
+
+330
+00:10:41,000 --> 00:10:43,000
+tips, then direct viewers to our
+
+331
+00:10:43,000 --> 00:10:44,000
+wedding workbook.
+
+332
+00:10:44,000 --> 00:10:47,000
+So how easy is AI digital products?
+
+333
+00:10:47,000 --> 00:10:49,000
+For learning curve,
+
+334
+00:10:49,000 --> 00:10:52,000
+I'm going to say about a week.
+
+335
+00:10:52,000 --> 00:10:53,000
+As you've just seen,
+
+336
+00:10:53,000 --> 00:10:55,000
+creating the product is pretty simple.
+
+337
+00:10:55,000 --> 00:10:56,000
+What takes a bit longer is figuring
+
+338
+00:10:56,000 --> 00:10:59,000
+out what people actually want to buy,
+
+339
+00:10:59,000 --> 00:11:00,000
+making sure it's useful and learning
+
+340
+00:11:00,000 --> 00:11:02,000
+how to promote it.
+
+341
+00:11:02,000 --> 00:11:06,000
+AI does, I'd say 75%.
+
+342
+00:11:06,000 --> 00:11:08,000
+And most of the creation is taken care
+
+343
+00:11:08,000 --> 00:11:09,000
+of, but you still need to check
+
+344
+00:11:09,000 --> 00:11:11,000
+everything properly to make sure the
+
+345
+00:11:11,000 --> 00:11:13,000
+finished product is up to scratch
+
+346
+00:11:13,000 --> 00:11:14,000
+and then spend time marketing
+
+347
+00:11:14,000 --> 00:11:15,000
+and promoting it.
+
+348
+00:11:15,000 --> 00:11:19,000
+Startup capital is around $59 USD a
+
+349
+00:11:19,000 --> 00:11:20,000
+month for the Higgsfield plus plan.
+
+350
+00:11:20,000 --> 00:11:22,000
+Although you might be able to get
+
+351
+00:11:22,000 --> 00:11:24,000
+started on their cheapest plan.
+
+352
+00:11:24,000 --> 00:11:25,000
+You won't need to pay for Claude
+
+353
+00:11:25,000 --> 00:11:27,000
+and most marketplaces let you start
+
+354
+00:11:27,000 --> 00:11:28,000
+selling without a monthly
+
+355
+00:11:28,000 --> 00:11:29,000
+subscription.
+
+356
+00:11:29,000 --> 00:11:31,000
+Now, as I use Higgsfield for the first
+
+357
+00:11:31,000 --> 00:11:33,000
+couple of methods, I thought,
+
+358
+00:11:33,000 --> 00:11:34,000
+why not reach out to them to see
+
+359
+00:11:34,000 --> 00:11:35,000
+if they'd be willing to give you guys
+
+360
+00:11:35,000 --> 00:11:36,000
+some sort of discount.
+
+361
+00:11:36,000 --> 00:11:38,000
+And they actually agreed to sponsor
+
+362
+00:11:38,000 --> 00:11:40,000
+this part of the video and they put
+
+363
+00:11:40,000 --> 00:11:42,000
+together an exclusive offer to the
+
+364
+00:11:42,000 --> 00:11:44,000
+first 5,000 people who sign up using
+
+365
+00:11:44,000 --> 00:11:45,000
+the link in the description
+
+366
+00:11:45,000 --> 00:11:47,000
+and enter the code Tilbury.
+
+367
+00:11:47,000 --> 00:11:49,000
+They also told me no other creator has
+
+368
+00:11:49,000 --> 00:11:50,000
+a discount code,
+
+369
+00:11:50,000 --> 00:11:52,000
+but we're closing in on 10 million
+
+370
+00:11:52,000 --> 00:11:53,000
+subscribers.
+
+371
+00:11:53,000 --> 00:11:54,000
+Thanks to you.
+
+372
+00:11:54,000 --> 00:11:55,000
+So I wanted to make sure you got
+
+373
+00:11:55,000 --> 00:11:57,000
+something special in return.
+
+374
+00:11:57,000 --> 00:12:00,000
+And the tool stack is just three.
+
+375
+00:12:00,000 --> 00:12:01,000
+To create the product,
+
+376
+00:12:01,000 --> 00:12:02,000
+Higgsfield for the illustrations
+
+377
+00:12:02,000 --> 00:12:05,000
+and a marketplace or website to sell it.
+
+378
+00:12:05,000 --> 00:12:07,000
+And finally, competition.
+
+379
+00:12:07,000 --> 00:12:09,000
+I'd say medium.
+
+380
+00:12:09,000 --> 00:12:10,000
+There are already plenty of people
+
+381
+00:12:10,000 --> 00:12:12,000
+selling digital products online
+
+382
+00:12:12,000 --> 00:12:14,000
+and now AI can make it so easy there's
+
+383
+00:12:14,000 --> 00:12:16,000
+only going to be more.
+
+384
+00:12:16,000 --> 00:12:17,000
+But that's why I'd focus on making
+
+385
+00:12:17,000 --> 00:12:21,000
+something genuinely useful.
+
+386
+00:12:21,000 --> 00:12:23,000
+Believe it or not, the advert I'm
+
+387
+00:12:23,000 --> 00:12:27,000
+about to show you was made entirely by AI.
+
+388
+00:12:27,000 --> 00:12:29,000
+And businesses are spending hundreds,
+
+389
+00:12:29,000 --> 00:12:30,000
+even thousands of dollars to have
+
+390
+00:12:30,000 --> 00:12:32,000
+professional adverts like this made to
+
+391
+00:12:32,000 --> 00:12:33,000
+help sell their products.
+
+392
+00:12:33,000 --> 00:12:35,000
+Now, just a couple of years ago,
+
+393
+00:12:35,000 --> 00:12:37,000
+getting paid to produce these kinds of
+
+394
+00:12:37,000 --> 00:12:39,000
+videos would have required years of
+
+395
+00:12:39,000 --> 00:12:40,000
+experience, expensive camera equipment
+
+396
+00:12:40,000 --> 00:12:43,000
+and a whole team of people helping you out.
+
+397
+00:12:43,000 --> 00:12:45,000
+But thanks to AI, you can now create
+
+398
+00:12:45,000 --> 00:12:47,000
+professional looking adverts from your
+
+399
+00:12:47,000 --> 00:12:49,000
+laptop, even as a complete beginner
+
+400
+00:12:49,000 --> 00:12:51,000
+without ever picking up a camera.
+
+401
+00:12:51,000 --> 00:12:53,000
+And it's not just videos,
+
+402
+00:12:53,000 --> 00:12:54,000
+you can also make product photos
+
+403
+00:12:54,000 --> 00:12:55,000
+and image ads as well.
+
+404
+00:12:55,000 --> 00:12:57,000
+I actually made a whole YouTube video
+
+405
+00:12:57,000 --> 00:12:59,000
+where I tried this side hustle myself
+
+406
+00:12:59,000 --> 00:13:01,000
+to see if I could make any money from it.
+
+407
+00:13:01,000 --> 00:13:02,000
+And I've got to say, I was pretty
+
+408
+00:13:02,000 --> 00:13:04,000
+impressed how it turned out.
+
+409
+00:13:04,000 --> 00:13:06,000
+So let me show you how to turn this
+
+410
+00:13:06,000 --> 00:13:07,000
+into a business.
+
+411
+00:13:07,000 --> 00:13:09,000
+First, we need to find businesses
+
+412
+00:13:09,000 --> 00:13:10,000
+that are already spending money on
+
+413
+00:13:10,000 --> 00:13:11,000
+advertising.
+
+414
+00:13:11,000 --> 00:13:14,000
+So let's head over to Meta's free ad
+
+415
+00:13:14,000 --> 00:13:16,000
+library where we can see the adverts
+
+416
+00:13:16,000 --> 00:13:17,000
+that businesses are currently running
+
+417
+00:13:17,000 --> 00:13:19,000
+on Facebook and Instagram.
+
+418
+00:13:19,000 --> 00:13:22,000
+Do you know what?
+
+419
+00:13:22,000 --> 00:13:24,000
+I'm thinking No Two Ways
+
+420
+00:13:24,000 --> 00:13:27,000
+because it's made by a fellow YouTuber.
+
+421
+00:13:27,000 --> 00:13:29,000
+Look at this.
+
+422
+00:13:29,000 --> 00:13:31,000
+cool ads and probably spending a ton
+
+423
+00:13:31,000 --> 00:13:34,000
+of cash on videographers and studio time.
+
+424
+00:13:34,000 --> 00:13:36,000
+So let's try and create a cinematic
+
+425
+00:13:36,000 --> 00:13:38,000
+sneaker advert ourselves using AI.
+
+426
+00:13:38,000 --> 00:13:42,000
+We can upload some photographs of
+
+427
+00:13:42,000 --> 00:13:45,000
+sneakers and then we can tell Claude
+
+428
+00:13:45,000 --> 00:13:50,000
+to create a detailed prompt for a 25
+
+429
+00:13:50,000 --> 00:13:54,000
+second cinematic sports commercial.
+
+430
+00:13:54,000 --> 00:13:58,000
+OK, now it's generated this massive
+
+431
+00:13:58,000 --> 00:13:59,000
+detail prompt.
+
+432
+00:13:59,000 --> 00:14:01,000
+It's literally planned every single
+
+433
+00:14:01,000 --> 00:14:03,000
+second of the video without us having
+
+434
+00:14:03,000 --> 00:14:04,000
+to think about anything.
+
+435
+00:14:04,000 --> 00:14:07,000
+Now, let's copy this prompt
+
+436
+00:14:07,000 --> 00:14:09,000
+and then head over to Higgsfield
+
+437
+00:14:09,000 --> 00:14:11,000
+website for this one.
+
+438
+00:14:11,000 --> 00:14:14,000
+I've played around with this a bit before.
+
+439
+00:14:14,000 --> 00:14:16,000
+It does look a little bit confusing at
+
+440
+00:14:16,000 --> 00:14:18,000
+first, but I think I've got the hang
+
+441
+00:14:18,000 --> 00:14:19,000
+of it now.
+
+442
+00:14:19,000 --> 00:14:22,000
+We can create a new project in Cinema
+
+443
+00:14:22,000 --> 00:14:26,000
+Studio, upload our photos,
+
+444
+00:14:26,000 --> 00:14:29,000
+paste our prompt and click generate.
+
+445
+00:14:29,000 --> 00:14:55,000
+Let's see what it comes up with.
+
+446
+00:14:55,000 --> 00:14:59,000
+OK, now that is very impressive.
+
+447
+00:14:59,000 --> 00:15:00,000
+Just look at the camera movements
+
+448
+00:15:00,000 --> 00:15:01,000
+and the lighting.
+
+449
+00:15:01,000 --> 00:15:03,000
+You'd never think that that started
+
+450
+00:15:03,000 --> 00:15:04,000
+with a photograph.
+
+451
+00:15:04,000 --> 00:15:06,000
+Now, you might be thinking,
+
+452
+00:15:06,000 --> 00:15:07,000
+why wouldn't these businesses just
+
+453
+00:15:07,000 --> 00:15:09,000
+make the adverts themselves?
+
+454
+00:15:09,000 --> 00:15:11,000
+Well, they could, but most business
+
+455
+00:15:11,000 --> 00:15:13,000
+owners like myself are busy enough
+
+456
+00:15:13,000 --> 00:15:15,000
+running their own companies without
+
+457
+00:15:15,000 --> 00:15:16,000
+having to worry about making adverts
+
+458
+00:15:16,000 --> 00:15:17,000
+as well.
+
+459
+00:15:17,000 --> 00:15:19,000
+And to be honest, lots don't even know
+
+460
+00:15:19,000 --> 00:15:20,000
+how to use AI.
+
+461
+00:15:20,000 --> 00:15:22,000
+So if you can take that job off their
+
+462
+00:15:22,000 --> 00:15:23,000
+hands and do it well,
+
+463
+00:15:23,000 --> 00:15:25,000
+there's a good reason for them to pay you.
+
+464
+00:15:25,000 --> 00:15:26,000
+If I was starting out,
+
+465
+00:15:26,000 --> 00:15:28,000
+I'll create a few impressive product
+
+466
+00:15:28,000 --> 00:15:30,000
+photos for a business and send them
+
+467
+00:15:30,000 --> 00:15:31,000
+over for free.
+
+468
+00:15:31,000 --> 00:15:32,000
+That's because showing someone what
+
+469
+00:15:32,000 --> 00:15:34,000
+you can actually do for the product is
+
+470
+00:15:34,000 --> 00:15:36,000
+far more convincing than just telling them.
+
+471
+00:15:36,000 --> 00:15:38,000
+Then, after you've impressed them with
+
+472
+00:15:38,000 --> 00:15:40,000
+a taster, you can offer to create some
+
+473
+00:15:40,000 --> 00:15:41,000
+video adverts too.
+
+474
+00:15:41,000 --> 00:15:43,000
+And to begin with, I'd probably charge
+
+475
+00:15:43,000 --> 00:15:44,000
+something like $50 USD per advert
+
+476
+00:15:44,000 --> 00:15:47,000
+or take a percentage of any profits
+
+477
+00:15:47,000 --> 00:15:48,000
+that your advert generates.
+
+478
+00:15:48,000 --> 00:15:50,000
+You could even offer them a monthly
+
+479
+00:15:50,000 --> 00:15:52,000
+package where you regularly create new
+
+480
+00:15:52,000 --> 00:15:53,000
+adverts for them.
+
+481
+00:15:53,000 --> 00:15:56,000
+So how easy is AI ad creatives?
+
+482
+00:15:56,000 --> 00:15:58,000
+For learning curve,
+
+483
+00:15:58,000 --> 00:16:00,000
+I'm going to say around.
+
+484
+00:16:00,000 --> 00:16:01,000
+Two weeks.
+
+485
+00:16:01,000 --> 00:16:02,000
+The tools are pretty easy to use,
+
+486
+00:16:02,000 --> 00:16:04,000
+but it'll take some practice to make
+
+487
+00:16:04,000 --> 00:16:06,000
+adverts that look professional without
+
+488
+00:16:06,000 --> 00:16:09,000
+any of those little AI mistakes.
+
+489
+00:16:09,000 --> 00:16:11,000
+AI does, I'd say,
+
+490
+00:16:11,000 --> 00:16:14,000
+about 75%.
+
+491
+00:16:14,000 --> 00:16:15,000
+It handles most of the actual
+
+492
+00:16:15,000 --> 00:16:17,000
+production from generating product
+
+493
+00:16:17,000 --> 00:16:18,000
+images to creating the finished
+
+494
+00:16:18,000 --> 00:16:20,000
+videos, but you're still responsible
+
+495
+00:16:20,000 --> 00:16:23,000
+for coming up with the good ideas,
+
+496
+00:16:23,000 --> 00:16:24,000
+refining the results,
+
+497
+00:16:24,000 --> 00:16:25,000
+and making sure everything is good
+
+498
+00:16:25,000 --> 00:16:28,000
+enough to deliver to a paying customer.
+
+499
+00:16:28,000 --> 00:16:29,000
+For startup capital,
+
+500
+00:16:29,000 --> 00:16:31,000
+you could probably get started with
+
+501
+00:16:31,000 --> 00:16:33,000
+the Plus plan, but because generating
+
+502
+00:16:33,000 --> 00:16:34,000
+videos uses more credits than
+
+503
+00:16:34,000 --> 00:16:36,000
+generating images, I'd personally go
+
+504
+00:16:36,000 --> 00:16:40,000
+with the $129 USD a month Ultra plan.
+
+505
+00:16:40,000 --> 00:16:43,000
+That means the tool stack is just one,
+
+506
+00:16:43,000 --> 00:16:44,000
+and you can use the free Meta ad
+
+507
+00:16:44,000 --> 00:16:46,000
+library to find potential customers.
+
+508
+00:16:46,000 --> 00:16:48,000
+And finally, for competition,
+
+509
+00:16:48,000 --> 00:16:50,000
+I'd say Medium.
+
+510
+00:16:50,000 --> 00:16:52,000
+There are already plenty of agencies
+
+511
+00:16:52,000 --> 00:16:54,000
+and creators making adverts for
+
+512
+00:16:54,000 --> 00:16:55,000
+businesses, but a lot of them are
+
+513
+00:16:55,000 --> 00:16:57,000
+still relying on traditional filming
+
+514
+00:16:57,000 --> 00:16:58,000
+and editing, and that's where I think
+
+515
+00:16:58,000 --> 00:17:00,000
+AI gives you a real advantage.
+
+516
+00:17:00,000 --> 00:17:02,000
+You can create professional-looking
+
+517
+00:17:02,000 --> 00:17:04,000
+adverts much faster,
+
+518
+00:17:04,000 --> 00:17:05,000
+experiment with different ideas,
+
+519
+00:17:05,000 --> 00:17:06,000
+and offer businesses something
+
+520
+00:17:06,000 --> 00:17:08,000
+that would have been far more
+
+521
+00:17:08,000 --> 00:17:10,000
+expensive to produce just a couple of
+
+522
+00:17:10,000 --> 00:17:13,000
+years ago.
+
+523
+00:17:13,000 --> 00:17:15,000
+People are secretly making thousands
+
+524
+00:17:15,000 --> 00:17:17,000
+of dollars a month from AI-generated
+
+525
+00:17:17,000 --> 00:17:19,000
+social media influencers,
+
+526
+00:17:19,000 --> 00:17:21,000
+like this one, who makes over
+
+527
+00:17:21,000 --> 00:17:22,000
+$10,000 USD per month,
+
+528
+00:17:22,000 --> 00:17:25,000
+or this one, who apparently makes 1.2
+
+529
+00:17:25,000 --> 00:17:26,000
+million a year.
+
+530
+00:17:26,000 --> 00:17:28,000
+Now, I actually tried this side hustle
+
+531
+00:17:28,000 --> 00:17:30,000
+myself in a separate video,
+
+532
+00:17:30,000 --> 00:17:32,000
+which ended up going pretty viral,
+
+533
+00:17:32,000 --> 00:17:34,000
+so if you wanna see how that went,
+
+534
+00:17:34,000 --> 00:17:35,000
+make sure to check it out.
+
+535
+00:17:35,000 --> 00:17:37,000
+And since making that video,
+
+536
+00:17:37,000 --> 00:17:39,000
+AI influencers have absolutely
+
+537
+00:17:39,000 --> 00:17:40,000
+exploded in popularity.
+
+538
+00:17:40,000 --> 00:17:42,000
+I think I might have started a trend.
+
+539
+00:17:42,000 --> 00:17:44,000
+And it makes sense when you think
+
+540
+00:17:44,000 --> 00:17:45,000
+about it.
+
+541
+00:17:45,000 --> 00:17:46,000
+Once you've built an audience,
+
+542
+00:17:46,000 --> 00:17:48,000
+you can make money in loads of
+
+543
+00:17:48,000 --> 00:17:49,000
+different ways,
+
+544
+00:17:49,000 --> 00:17:50,000
+through brand deals,
+
+545
+00:17:50,000 --> 00:17:51,000
+affiliate marketing,
+
+546
+00:17:51,000 --> 00:17:53,000
+advertising, or even selling your own
+
+547
+00:17:53,000 --> 00:17:55,000
+Let me show you how it works.
+
+548
+00:17:55,000 --> 00:17:57,000
+First, we need to decide what our
+
+549
+00:17:57,000 --> 00:17:59,000
+influencer's gonna look like.
+
+550
+00:17:59,000 --> 00:18:01,000
+Now, last time I tried this,
+
+551
+00:18:01,000 --> 00:18:02,000
+I made my influencers look as
+
+552
+00:18:02,000 --> 00:18:03,000
+realistic as possible.
+
+553
+00:18:03,000 --> 00:18:05,000
+But today, let's have a bit of fun
+
+554
+00:18:05,000 --> 00:18:06,000
+with it, and create something
+
+555
+00:18:06,000 --> 00:18:08,000
+that stands out a little bit more.
+
+556
+00:18:08,000 --> 00:18:10,000
+So, I've written a prompt here,
+
+557
+00:18:10,000 --> 00:18:12,000
+asking Higgsfield to actually create a
+
+558
+00:18:12,000 --> 00:18:14,000
+ridiculous-looking elderly chef,
+
+559
+00:18:14,000 --> 00:18:16,000
+with enormous white hair,
+
+560
+00:18:16,000 --> 00:18:18,000
+a huge mustache, round glasses,
+
+561
+00:18:18,000 --> 00:18:20,000
+and a bright purple outfit.
+
+562
+00:18:20,000 --> 00:18:21,000
+Okay, here we go.
+
+563
+00:18:21,000 --> 00:18:24,000
+Okay, so it's given us a few different
+
+564
+00:18:24,000 --> 00:18:26,000
+versions to choose from.
+
+565
+00:18:26,000 --> 00:18:27,000
+Look at him, he looks like he's
+
+566
+00:18:27,000 --> 00:18:28,000
+escaped from a Michelin-star
+
+567
+00:18:28,000 --> 00:18:30,000
+restaurant, or a circus.
+
+568
+00:18:30,000 --> 00:18:33,000
+Now, let's see if we can actually
+
+569
+00:18:33,000 --> 00:18:35,000
+bring him to life.
+
+570
+00:18:35,000 --> 00:18:37,000
+So, I'm gonna ask Claude to make some
+
+571
+00:18:37,000 --> 00:18:41,000
+fun viral videos.
+
+572
+00:18:41,000 --> 00:18:43,000
+Right, let's see what we've got.
+
+573
+00:18:43,000 --> 00:18:48,000
+Actually, that's quite funny.
+
+574
+00:18:48,000 --> 00:18:53,000
+He looks like a right nutter.
+
+575
+00:18:53,000 --> 00:19:00,000
+I reckon he is gonna go absolutely viral.
+
+576
+00:19:00,000 --> 00:19:02,000
+That is actually pretty good,
+
+577
+00:19:02,000 --> 00:19:13,000
+that is.
+
+578
+00:19:13,000 --> 00:19:15,000
+Imagine him coming out to your table
+
+579
+00:19:15,000 --> 00:19:17,000
+and serving you, you'd send him back.
+
+580
+00:19:17,000 --> 00:19:20,000
+I have to say, I think we've just
+
+581
+00:19:20,000 --> 00:19:22,000
+found the next big social media sensation.
+
+582
+00:19:22,000 --> 00:19:23,000
+Now, of course,
+
+583
+00:19:23,000 --> 00:19:25,000
+creating a character is only the beginning.
+
+584
+00:19:25,000 --> 00:19:26,000
+To actually make money,
+
+585
+00:19:26,000 --> 00:19:27,000
+we need to build an audience.
+
+586
+00:19:27,000 --> 00:19:28,000
+And from my experience,
+
+587
+00:19:28,000 --> 00:19:30,000
+it's usually best to pick a profitable
+
+588
+00:19:30,000 --> 00:19:32,000
+niche and become known for one
+
+589
+00:19:32,000 --> 00:19:35,000
+particular thing.
+
+590
+00:19:35,000 --> 00:19:36,000
+influencer around food,
+
+591
+00:19:36,000 --> 00:19:37,000
+like we just did.
+
+592
+00:19:37,000 --> 00:19:38,000
+Or, you might choose the fitness
+
+593
+00:19:38,000 --> 00:19:41,000
+niche, personal finance,
+
+594
+00:19:41,000 --> 00:19:42,000
+relationships, or even cars.
+
+595
+00:19:42,000 --> 00:19:43,000
+The important thing is to choose
+
+596
+00:19:43,000 --> 00:19:44,000
+something people are interested in,
+
+597
+00:19:44,000 --> 00:19:46,000
+and where there are products you could
+
+598
+00:19:46,000 --> 00:19:47,000
+eventually sell or promote.
+
+599
+00:19:47,000 --> 00:19:49,000
+With our chef, for example,
+
+600
+00:19:49,000 --> 00:19:50,000
+we could eventually sell our own
+
+601
+00:19:50,000 --> 00:19:52,000
+digital cookbook, or promote kitchen
+
+602
+00:19:52,000 --> 00:19:54,000
+equipment through affiliate links.
+
+603
+00:19:54,000 --> 00:19:56,000
+So how easy is it to actually make
+
+604
+00:19:56,000 --> 00:19:58,000
+money with AI influencers?
+
+605
+00:19:58,000 --> 00:20:00,000
+For LearningCurve, I'm going to show
+
+606
+00:20:00,000 --> 00:20:02,000
+I'm gonna say one to two months.
+
+607
+00:20:02,000 --> 00:20:04,000
+Creating a character is pretty
+
+608
+00:20:04,000 --> 00:20:06,000
+straightforward.
+
+609
+00:20:06,000 --> 00:20:08,000
+kind of content people actually want
+
+610
+00:20:08,000 --> 00:20:10,000
+to watch and how to build an audience
+
+611
+00:20:10,000 --> 00:20:12,000
+around it.
+
+612
+00:20:12,000 --> 00:20:13,000
+when I tried this myself.
+
+613
+00:20:13,000 --> 00:20:15,000
+I created three different AI
+
+614
+00:20:15,000 --> 00:20:17,000
+influencers, but only gave myself
+
+615
+00:20:17,000 --> 00:20:18,000
+seven days to test them.
+
+616
+00:20:18,000 --> 00:20:20,000
+After just a few days,
+
+617
+00:20:20,000 --> 00:20:22,000
+I'd already decided which one to focus
+
+618
+00:20:22,000 --> 00:20:24,000
+on, but then one of the others started
+
+619
+00:20:24,000 --> 00:20:25,000
+going viral.
+
+620
+00:20:25,000 --> 00:20:27,000
+So looking back, I really should have
+
+621
+00:20:27,000 --> 00:20:28,000
+given them more time before deciding
+
+622
+00:20:28,000 --> 00:20:30,000
+which one had the most potential.
+
+623
+00:20:30,000 --> 00:20:32,000
+If you want me to rerun that
+
+624
+00:20:32,000 --> 00:20:34,000
+experiment with 30 days,
+
+625
+00:20:34,000 --> 00:20:35,000
+let me know in the comments.
+
+626
+00:20:35,000 --> 00:20:39,000
+AI does, I'd say, 70%,
+
+627
+00:20:39,000 --> 00:20:40,000
+but you're still responsible for
+
+628
+00:20:40,000 --> 00:20:42,000
+coming up with entertaining ideas
+
+629
+00:20:42,000 --> 00:20:43,000
+and growing the account.
+
+630
+00:20:43,000 --> 00:20:45,000
+For startup capital,
+
+631
+00:20:45,000 --> 00:20:49,000
+let's go with $149 USD.
+
+632
+00:20:49,000 --> 00:20:51,000
+That's around $129 USD a month for the
+
+633
+00:20:51,000 --> 00:20:53,000
+Ultra plan, which will allow you to
+
+634
+00:20:53,000 --> 00:20:54,000
+create plenty of videos,
+
+635
+00:20:54,000 --> 00:20:56,000
+and then $20 USD for Claude's Pro plan.
+
+636
+00:20:56,000 --> 00:20:58,000
+And the tool stack,
+
+637
+00:20:58,000 --> 00:20:59,000
+that's two.
+
+638
+00:20:59,000 --> 00:21:00,000
+That's all we're using to create the
+
+639
+00:21:00,000 --> 00:21:02,000
+character and generate the videos.
+
+640
+00:21:02,000 --> 00:21:04,000
+And finally, for competition,
+
+641
+00:21:04,000 --> 00:21:06,000
+I'm gonna say low.
+
+642
+00:21:06,000 --> 00:21:08,000
+More and more people are experimenting
+
+643
+00:21:08,000 --> 00:21:09,000
+with AI influencers,
+
+644
+00:21:09,000 --> 00:21:11,000
+but to be honest with you,
+
+645
+00:21:11,000 --> 00:21:12,000
+most of what people are creating isn't
+
+646
+00:21:12,000 --> 00:21:13,000
+being monetized.
+
+647
+00:21:13,000 --> 00:21:15,000
+If you want to make money,
+
+648
+00:21:15,000 --> 00:21:16,000
+you have to think outside the box
+
+649
+00:21:16,000 --> 00:21:18,000
+and create a character who's genuinely
+
+650
+00:21:18,000 --> 00:21:20,000
+entertaining and unique that people
+
+651
+00:21:20,000 --> 00:21:22,000
+will keep coming back for.
+
+652
+00:21:22,000 --> 00:21:23,000
+Just make sure you always make it
+
+653
+00:21:23,000 --> 00:21:25,000
+clear that your character is AI,
+
+654
+00:21:25,000 --> 00:21:27,000
+so you're not tricking anyone into
+
+655
+00:21:27,000 --> 00:21:30,000
+watching your videos.
+
+656
+00:21:30,000 --> 00:21:32,000
+Just a few years ago,
+
+657
+00:21:32,000 --> 00:21:33,000
+if you wanted to build your own app,
+
+658
+00:21:33,000 --> 00:21:35,000
+you'd even need to learn how to code
+
+659
+00:21:35,000 --> 00:21:37,000
+or pay someone thousands of dollars to
+
+660
+00:21:37,000 --> 00:21:38,000
+build it for you.
+
+661
+00:21:38,000 --> 00:21:40,000
+Now, you can build one in an afternoon
+
+662
+00:21:40,000 --> 00:21:42,000
+by just typing what you want
+
+663
+00:21:42,000 --> 00:21:45,000
+and get paid every time someone uses it.
+
+664
+00:21:45,000 --> 00:21:46,000
+There are two ways you can go about
+
+665
+00:21:46,000 --> 00:21:47,000
+making money from this.
+
+666
+00:21:47,000 --> 00:21:49,000
+The easiest is to publish your app on
+
+667
+00:21:49,000 --> 00:21:50,000
+Higgsfield.
+
+668
+00:21:50,000 --> 00:21:51,000
+They've actually got their own
+
+669
+00:21:51,000 --> 00:21:53,000
+marketplace where people can discover
+
+670
+00:21:53,000 --> 00:21:54,000
+and use apps that other people have built.
+
+671
+00:21:54,000 --> 00:21:56,000
+And when someone uses your app,
+
+672
+00:21:56,000 --> 00:21:58,000
+they pay in credits and then you can
+
+673
+00:21:58,000 --> 00:22:00,000
+add your own margin on top.
+
+674
+00:22:00,000 --> 00:22:02,000
+Or if you'd rather charge people a
+
+675
+00:22:02,000 --> 00:22:03,000
+monthly subscription,
+
+676
+00:22:03,000 --> 00:22:04,000
+you can take your app's code
+
+677
+00:22:04,000 --> 00:22:06,000
+and run it on your own website.
+
+678
+00:22:06,000 --> 00:22:07,000
+The key is to build something
+
+679
+00:22:07,000 --> 00:22:09,000
+that businesses will want to use over
+
+680
+00:22:09,000 --> 00:22:10,000
+and over again.
+
+681
+00:22:10,000 --> 00:22:12,000
+So let's take real estate agencies,
+
+682
+00:22:12,000 --> 00:22:13,000
+for example.
+
+683
+00:22:13,000 --> 00:22:14,000
+When they're selling an empty
+
+684
+00:22:14,000 --> 00:22:16,000
+property, it can be difficult for
+
+685
+00:22:16,000 --> 00:22:17,000
+buyers to imagine what it would look
+
+686
+00:22:17,000 --> 00:22:18,000
+like furnished.
+
+687
+00:22:18,000 --> 00:22:20,000
+So some agents pay to have their
+
+688
+00:22:20,000 --> 00:22:21,000
+properties virtually staged with
+
+689
+00:22:21,000 --> 00:22:23,000
+furniture, making homes look more
+
+690
+00:22:23,000 --> 00:22:24,000
+appealing and increasing their
+
+691
+00:22:24,000 --> 00:22:25,000
+perceived value.
+
+692
+00:22:25,000 --> 00:22:26,000
+But what if we could create an app
+
+693
+00:22:26,000 --> 00:22:28,000
+that does this in seconds
+
+694
+00:22:28,000 --> 00:22:30,000
+and then get real estate agencies to
+
+695
+00:22:30,000 --> 00:22:32,000
+pay us for virtually staging their properties?
+
+696
+00:22:32,000 --> 00:22:34,000
+Well, I've written a prompt here in
+
+697
+00:22:34,000 --> 00:22:35,000
+Claude asking it to build an app
+
+698
+00:22:35,000 --> 00:22:39,000
+called Room Stager for real estate agents.
+
+699
+00:22:39,000 --> 00:22:41,000
+Okay, it's getting to work.
+
+700
+00:22:41,000 --> 00:22:42,000
+The moment of truth.
+
+701
+00:22:42,000 --> 00:22:44,000
+Let's test it out.
+
+702
+00:22:44,000 --> 00:22:46,000
+I'll upload a photo of an empty room
+
+703
+00:22:46,000 --> 00:22:50,000
+and then let's pick luxury.
+
+704
+00:22:50,000 --> 00:22:52,000
+And look at that.
+
+705
+00:22:52,000 --> 00:22:54,000
+I mean, that is clearly the same room,
+
+706
+00:22:54,000 --> 00:22:55,000
+but the decor makes it look
+
+707
+00:22:55,000 --> 00:22:57,000
+so much more desirable.
+
+708
+00:22:57,000 --> 00:22:58,000
+So just how easy is it to make money
+
+709
+00:22:58,000 --> 00:23:00,000
+with AI app building?
+
+710
+00:23:00,000 --> 00:23:02,000
+For LearningCurve, I'm gonna have to
+
+711
+00:23:02,000 --> 00:23:05,000
+say two to three months.
+
+712
+00:23:05,000 --> 00:23:07,000
+Building the app is the quick bit,
+
+713
+00:23:07,000 --> 00:23:08,000
+as you've just seen.
+
+714
+00:23:08,000 --> 00:23:10,000
+What takes the time is testing it,
+
+715
+00:23:10,000 --> 00:23:12,000
+fixing whatever breaks by telling the
+
+716
+00:23:12,000 --> 00:23:14,000
+AI what's wrong and finding people who
+
+717
+00:23:14,000 --> 00:23:15,000
+actually use it.
+
+718
+00:23:15,000 --> 00:23:19,000
+For AI Does, I'd say 70%.
+
+719
+00:23:19,000 --> 00:23:22,000
+Your 30% is coming up with an idea
+
+720
+00:23:22,000 --> 00:23:24,000
+people actually want to use,
+
+721
+00:23:24,000 --> 00:23:25,000
+making sure everything works properly
+
+722
+00:23:25,000 --> 00:23:27,000
+and getting it in front of them.
+
+723
+00:23:27,000 --> 00:23:32,000
+Startup capital is around $39 USD a
+
+724
+00:23:32,000 --> 00:23:34,000
+month, $20 USD a month for Claude's
+
+725
+00:23:34,000 --> 00:23:36,000
+pro plan and then $19 USD a month for
+
+726
+00:23:36,000 --> 00:23:37,000
+Higgsfield's starter plan,
+
+727
+00:23:37,000 --> 00:23:39,000
+which should give you enough credits
+
+728
+00:23:39,000 --> 00:23:43,000
+for this one.
+
+729
+00:23:43,000 --> 00:23:45,000
+And finally, for competition,
+
+730
+00:23:45,000 --> 00:23:47,000
+I'm gonna say low.
+
+731
+00:23:47,000 --> 00:23:49,000
+Now, AI app builders are becoming more
+
+732
+00:23:49,000 --> 00:23:51,000
+popular, but I think we're still early
+
+733
+00:23:51,000 --> 00:23:53,000
+when it comes to people using them to
+
+734
+00:23:53,000 --> 00:23:54,000
+create useful tools for businesses.
+
+735
+00:23:54,000 --> 00:23:56,000
+If you wanna see me actually try out
+
+736
+00:23:56,000 --> 00:23:58,000
+an AI side hustle and document the
+
+737
+00:23:58,000 --> 00:24:00,000
+real results, I'll leave that.
+
+738
+00:24:00,000 --> 00:24:01,000
+Video right up there,
+
+739
+00:24:01,000 --> 00:24:02,000
+but don't click on it just yet.
+
+740
+00:24:02,000 --> 00:24:04,000
+Make sure to subscribe if you wanna
+
+741
+00:24:04,000 --> 00:24:05,000
+grow your wealth, okay?
+
+742
+00:24:05,000 --> 00:24:09,000
+I'll see you over there.
