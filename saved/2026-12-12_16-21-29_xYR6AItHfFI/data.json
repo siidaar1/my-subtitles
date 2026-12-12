@@ -1,0 +1,431 @@
+{
+  "id": "2026-12-12_16-21-29_xYR6AItHfFI",
+  "url": "https://youtu.be/xYR6AItHfFI?si=9rHbVnK-sE6yvJJS",
+  "video_id": "xYR6AItHfFI",
+  "title": "How to Make Viral 3D Roblox Shorts Using Claude (Free Skill)",
+  "lang": "ckb",
+  "language": "Kurdish (Sorani)",
+  "engine": "gemini",
+  "created": "2026-12-12T16:21:29",
+  "status": "done",
+  "original": [
+    {
+      "time": "0:00",
+      "text": "This channel got 34 million views on a two-minute Roblox animation. Here's how to make one. Start to finish with no animation software."
+    },
+    {
+      "time": "0:09",
+      "text": "He's only posted about 30 videos, and he's making between 15 and $20,000 a month."
+    },
+    {
+      "time": "0:16",
+      "text": "I'm gonna show you exactly how he makes them in only six minutes. And this one, I made it myself."
+    },
+    {
+      "time": "0:23",
+      "text": "You don't need Roblox Studio or Blender."
+    },
+    {
+      "time": "0:25",
+      "text": "You need just Claude, ElevenLabs, and the skill I'm gonna show you, so you can copy along. Let's get into it."
+    },
+    {
+      "time": "0:32",
+      "text": "First, why do his videos blow up? Look at his early ones."
+    },
+    {
+      "time": "0:36",
+      "text": "30 second clips, I became a pirate, I spawned in ancient Egypt, most of them stayed under 2 million views."
+    },
+    {
+      "time": "0:43",
+      "text": "Then, at the end of October, he changed one thing."
+    },
+    {
+      "time": "0:47",
+      "text": "Every video became a world with one strange rule. Don't cross the blue line. The ocean pulls back."
+    },
+    {
+      "time": "0:54",
+      "text": "About two minutes long, one emoji in the title. And every big hit since then is that format. So that's the format we're going to copy."
+    },
+    {
+      "time": "1:03",
+      "text": "And the skill already knows it. Step 1. Upload the skill and generate your story."
+    },
+    {
+      "time": "1:07",
+      "text": "First, download the skill file from the link in the description."
+    },
+    {
+      "time": "1:12",
+      "text": "Now, click the plus icon in the chat box and upload the file you just downloaded. Next, tell Claude to run the skill."
+    },
+    {
+      "time": "1:20",
+      "text": "If it fails, just copy the error and tell Claude to fix it."
+    },
+    {
+      "time": "1:23",
+      "text": "Claude starts by generating video title ideas, each with a short summary. See this?"
+    },
+    {
+      "time": "1:29",
+      "text": "World stories, about two minutes in this world, the exact format we just talked about. Read them and choose the one you like the most."
+    },
+    {
+      "time": "1:38",
+      "text": "Hmm, I'll choose this one. Every kid gets one key."
+    },
+    {
+      "time": "1:42",
+      "text": "Once you select your title, Claude writes a complete script for your video."
+    },
+    {
+      "time": "1:46",
+      "text": "As you can see here, then Claude asks for your approval."
+    },
+    {
+      "time": "1:51",
+      "text": "Review it and if you like the script, approve it. Step 2. Now we need a voiceover."
+    },
+    {
+      "time": "1:58",
+      "text": "We'll do that with ElevenLabs."
+    },
+    {
+      "time": "2:00",
+      "text": "Take the script, go to ElevenLabs, open Text to Speech, select a voice, and paste the script into the text box."
+    },
+    {
+      "time": "2:07",
+      "text": "Here's a trick, click Auto Tag."
+    },
+    {
+      "time": "2:11",
+      "text": "It adds little emotion cues, a whisper here, a chuckle there, so it sounds like a storyteller, not a robot. Now hit Generate."
+    },
+    {
+      "time": "2:19",
+      "text": "Once the voiceover is ready, download the audio file and go back to Claude."
+    },
+    {
+      "time": "2:24",
+      "text": "Upload the voice over directly into the chat, and that's about it!"
+    },
+    {
+      "time": "2:29",
+      "text": "Step three, create the characters and build the storyboard."
+    },
+    {
+      "time": "2:33",
+      "text": "Once you upload the audio, Claude listens to the voiceover and times every single word. Then it builds your cast. Here's mine."
+    },
+    {
+      "time": "2:42",
+      "text": "Me, Nell with her gold key, Bram, Pip, and Grandpa."
+    },
+    {
+      "time": "2:46",
+      "text": "Every character also gets a face sheet so their expressions stay the same in every shot. Next, the storyboard."
+    },
+    {
+      "time": "2:54",
+      "text": "One frame for every shot. My two-minute story has 87 shots. A new shot on almost every sentence."
+    },
+    {
+      "time": "3:01",
+      "text": "That's what keeps people watching. Now, before we render, we preview."
+    },
+    {
+      "time": "3:06",
+      "text": "Rendering takes time and Claude usage, and we don't want to spend that for nothing. So, go through the storyboard."
+    },
+    {
+      "time": "3:13",
+      "text": "If anything looks bad to you, a character in the wrong place, or a face that doesn't fit, simply tell Claude to fix it."
+    },
+    {
+      "time": "3:20",
+      "text": "When it looks right, type render."
+    },
+    {
+      "time": "3:22",
+      "text": "Claude reviews all the details one more time and renders the video right on your computer. No Roblox Studio, no Blender."
+    },
+    {
+      "time": "3:30",
+      "text": "Every frame is built in code."
+    },
+    {
+      "time": "3:32",
+      "text": "Mine took about 10 minutes, and then you get the final video. Now, let's take a look at the result together."
+    },
+    {
+      "time": "3:40",
+      "text": "In this world, every kid gets one key when they turn ten. And every key opens one door in town."
+    },
+    {
+      "time": "3:48",
+      "text": "You see, whatever is behind your door is yours for life."
+    },
+    {
+      "time": "3:52",
+      "text": "Bram's key opens the bakery, so he gets free bread forever."
+    },
+    {
+      "time": "3:56",
+      "text": "Pip's key opens the clock tower, so she winds it every night. And Nell's key is gold. It opens the great gate of the castle."
+    },
+    {
+      "time": "4:04",
+      "text": "And there's only one rule. Only you can turn your key. But here's the weird part. Nobody knows who made the locks."
+    },
+    {
+      "time": "4:12",
+      "text": "They were here before the town. Me?"
+    },
+    {
+      "time": "4:15",
+      "text": "When I turned ten, the mayor gave me a tiny iron key, and it opened the broom cupboard in the castle wall."
+    },
+    {
+      "time": "4:21",
+      "text": "Inside, there are three brooms, one bucket, and a draft. The cupboard is always cold, even in summer."
+    },
+    {
+      "time": "4:28",
+      "text": "Nell laughed so hard she dropped her gold key. She calls me Mop. Now everyone calls me Mop."
+    },
+    {
+      "time": "4:35",
+      "text": "Just look at how beautifully everything has come together. And that's the entire workflow."
+    },
+    {
+      "time": "4:41",
+      "text": "We used Claude to develop the story, ElevenLabs to create the voiceover, and the animation skill to turn everything into a finished Roblox video."
+    },
+    {
+      "time": "4:50",
+      "text": "If you're interested in how I made this video, check out my other video that shows how to turn Claude into a motion designer."
+    },
+    {
+      "time": "4:56",
+      "text": "If you found this tutorial helpful, hit like and subscribe for more AI tutorials."
+    },
+    {
+      "time": "5:01",
+      "text": "Let me know in the comments what you want to see in the next one."
+    }
+  ],
+  "translated": [
+    {
+      "time": "0:00",
+      "text": "ئەم کەناڵە ٣٤ ملیۆن بینەری هەبوو بە ئەنیمەیشنی ڕۆبلۆکسی دوو خولەکی. ئێرە چۆنێتی دروستکردنیەتی، لە سەرەتاوە تا کۆتایی بەبێ هیچ بەرنامەیەکی ئەنیمەیشن."
+    },
+    {
+      "time": "0:09",
+      "text": "تەنها نزیکەی ٣٠ ڤیدیۆی پۆست کردووە و مانگانە لە نێوان ١٥ بۆ ٢٠ هەزار دۆلاری دەستدەکەوێت."
+    },
+    {
+      "time": "0:16",
+      "text": "بە وردی پیشانت دەدەم چۆن دروستی دەکات تەنها لە شەش خولەکدا، ئەمەی ئێرەش خۆم دروستم کردووە."
+    },
+    {
+      "time": "0:23",
+      "text": "پێویستت بە Roblox Studio یان Blender نییە."
+    },
+    {
+      "time": "0:25",
+      "text": "تەنها پێویستت بە Claude و ElevenLabs و ئەو skillـەیە کە پیشانت دەدەم تا تۆش بەدوامدا بیکەیت. با دەست پێ بکەین."
+    },
+    {
+      "time": "0:32",
+      "text": "سەرەتا بۆچی ڤیدیۆکانی ئاوا دەتەقنەوە؟ سەیری ڤیدیۆ کۆنەکانی بکە."
+    },
+    {
+      "time": "0:36",
+      "text": "دیمەنی ٣٠ چرکەیی، بووم بە چەتەی دەریا، لە میسری کۆندا دەرکەوتم، زۆربەیان لە ژێر ٢ ملیۆن بینەر مانەوە."
+    },
+    {
+      "time": "0:43",
+      "text": "دواتر لە کۆتایی مانگی ئۆکتۆبەردا، یەک شتی گۆڕی."
+    },
+    {
+      "time": "0:47",
+      "text": "هەر ڤیدیۆیەک بوو بە جیهانێک بە یەک یاسای سەیر. هێڵە شینەکە مەبەزێنە، دەریا دەکشێتەوە."
+    },
+    {
+      "time": "0:54",
+      "text": "نزیکەی دوو خولەک درێژ بێت و یەک ئیمۆجی لە ناونیشانەکەدا بێت. لەو کاتەوە هەر سەرکەوتنێکی گەورەی هەبووە هەر ئەو شێوازەیە، بۆیە ئەو شێوازە کۆپی دەکەین."
+    },
+    {
+      "time": "1:03",
+      "text": "skillـەکەش پێشوەختە دەیزانێت. هەنگاوی یەکەم: skillـەکە بار بکە و چیرۆکەکەت دروست بکە."
+    },
+    {
+      "time": "1:07",
+      "text": "سەرەتا فایلی skillـەکە لەو لینکەی لە دیسکریپشندایە دابەزێنە."
+    },
+    {
+      "time": "1:12",
+      "text": "ئێستا کلیل لە ئایکۆنی کۆکردنەوە بدە لە چاتەکەدا و ئەو فایلەی تازە داتگرتووە باری بکە، دواتر بە Claude بڵێ skillـەکە جێبەجێ بکات."
+    },
+    {
+      "time": "1:20",
+      "text": "ئەگەر سەرکەوتوو نەبوو، تەنها هەڵەکە کۆپی بکە و بە Claude بڵێ چاکی بکات."
+    },
+    {
+      "time": "1:23",
+      "text": "Claude سەرەتا بیرۆکەی ناونیشانی ڤیدیۆ دروست دەکات، هەر یەکەی بە کورتەیەکەوە. ئەمە دەبینیت؟"
+    },
+    {
+      "time": "1:29",
+      "text": "چیرۆکی جیهانەکان، نزیکەی دوو خولەک لەم جیهانەدا، هەر ئەو شێوازەی تازە باسمان کرد. بیانخوێنەرەوە و ئەوەی زۆر بە دڵتە هەڵیبژێرە."
+    },
+    {
+      "time": "1:38",
+      "text": "همم، ئەمەیان هەڵدەبژێرم: هەر منداڵێک یەک کلیل وەردەگرێت."
+    },
+    {
+      "time": "1:42",
+      "text": "هەر کە ناونیشانەکەت هەڵبژارد، Claude سیناریۆیەکی تەواو بۆ ڤیدیۆکەت دەنووسێت."
+    },
+    {
+      "time": "1:46",
+      "text": "وەک لێرەدا دەیبینیت، پاشان Claude داوای ڕەزامەندیت لێ دەکات."
+    },
+    {
+      "time": "1:51",
+      "text": "پێداچوونەوەی بۆ بکە و ئەگەر سیناریۆکەت بە دڵ بوو، پەسەندی بکە. هەنگاوی دووەم: ئێستا پێویستمان بە دەنگ هەیە."
+    },
+    {
+      "time": "1:58",
+      "text": "ئەوەش بە ElevenLabs دەکەین."
+    },
+    {
+      "time": "2:00",
+      "text": "سیناریۆکە ببە و بڕۆ بۆ ElevenLabs، بەشی Text to Speech بکەرەوە، دەنگێک هەڵبژێرە و سیناریۆکە لە بۆکسی نووسینەکەدا دابنێ."
+    },
+    {
+      "time": "2:07",
+      "text": "ئەمەش فێڵێکە، کلیل لە Auto Tag بدە."
+    },
+    {
+      "time": "2:11",
+      "text": "هێمای بچووکی هەست و سۆز زیاد دەکات، چپەچپێک لێرە و پێکەنینی هێواشێک لەوێ، تا وەک چیرۆکبێژ بێت نەک ڕۆبۆت. ئێستا کلیل لە Generate بدە."
+    },
+    {
+      "time": "2:19",
+      "text": "هەر کە دەنگەکە ئامادە بوو، فایلی دەنگەکە دابەزێنە و بڕۆرەوە بۆ لای Claude."
+    },
+    {
+      "time": "2:24",
+      "text": "ڕاستەوخۆ دەنگەکە لە چاتەکەدا بار بکە، ئەوەندەشە!"
+    },
+    {
+      "time": "2:29",
+      "text": "هەنگاوی سێیەم: کارەکتەرەکان دروست بکە و ستۆری بۆردەکە ڕێک بخە."
+    },
+    {
+      "time": "2:33",
+      "text": "هەر کە دەنگەکەت بار کرد، Claude گوێ لە دەنگەکە دەگرێت و کاتی هەر وشەیەک بە وردی ڕێک دەخات، پاشان کارەکتەرەکانت دروست دەکات. ئەمەش هی منە."
+    },
+    {
+      "time": "2:42",
+      "text": "من، Nell بە کلیلە زێڕینەکەیەوە، Bram، Pip و باپیرە."
+    },
+    {
+      "time": "2:46",
+      "text": "هەر کارەکتەرێکیش دیمەنی ڕووخساری خۆی وەردەگرێت تا لە هەر گرتەیەکدا دەربڕینی ڕووخساری وەک خۆی بمێنێتەوە. دواتر ستۆری بۆردەکە."
+    },
+    {
+      "time": "2:54",
+      "text": "یەک چوارچێوە بۆ هەر گرتەیەک. چیرۆکە دوو خولەکییەکەی من ٨٧ گرتەیە، لەسەر هەر ڕستەیەک نزیکەی گرتەیەکی نوێیە."
+    },
+    {
+      "time": "3:01",
+      "text": "ئەمەش ئەو شتەیە کە خەڵک وا لێ دەکات بەردەوام بن لە سەیرکردن. ئێستا پێش ئەوەی ڕێندەری بکەین، پێشبینینی دەکەین."
+    },
+    {
+      "time": "3:06",
+      "text": "ڕێندەرکردن کات و بەکارهێنانی Claude دەبات و نامانەوێت بەخۆڕایی بەکار بێت، بۆیە بە ستۆری بۆردەکەدا بچۆرەوە."
+    },
+    {
+      "time": "3:13",
+      "text": "ئەگەر شتێک بە لاتەوە خراپ دیار بوو، کارەکتەرێک لە شوێنی هەڵە بوو یان ڕووخسارێک نەدەگونجا، بە سادەیی بە Claude بڵێ چاکی بکات."
+    },
+    {
+      "time": "3:20",
+      "text": "کە دروست بوو، بنووسە render."
+    },
+    {
+      "time": "3:22",
+      "text": "Claude جارێکی تر چاو بە هەموو وردەکارییەکاندا دەخشێنێتەوە و ڕاستەوخۆ لە کۆمپیوتەرەکەتدا ڤیدیۆکە ڕێندەر دەکات. نە Roblox Studio نە Blender."
+    },
+    {
+      "time": "3:30",
+      "text": "هەر چوارچێوەیەک بە کۆد دروست دەکرێت."
+    },
+    {
+      "time": "3:32",
+      "text": "هی من نزیکەی ١٠ خولەکی پێ چوو و پاشان ڤیدیۆ کۆتاییەکەت دەستدەکەوێت. ئێستا با پێکەوە سەیری ئەنجامەکە بکەین."
+    },
+    {
+      "time": "3:40",
+      "text": "لەم جیهانەدا، هەر منداڵێک کە تەمەنی دەبێت بە دە ساڵ یەک کلیل وەردەگرێت و هەر کلیلێک دەرگایەک لە شارۆچکەکەدا دەکاتەوە."
+    },
+    {
+      "time": "3:48",
+      "text": "دەزانیت، هەر شتێک لە پشت دەرگاکەتەوە بێت بۆ هەتاهەتایە هی خۆتە."
+    },
+    {
+      "time": "3:52",
+      "text": "کلیلەکەی Bram دەرگای نانەواخانەکە دەکاتەوە، بۆیە هەمیشە نانێکی بێبەرامبەری دەستدەکەوێت."
+    },
+    {
+      "time": "3:56",
+      "text": "کلیلی Pip تاوەری کاتژمێرەکە دەکاتەوە، بۆیە هەموو شەوێک دەیسووڕێنێتەوە. کلیلی Nellـیش زێڕە، و دەروازە گەورەکەی قەڵاکە دەکاتەوە."
+    },
+    {
+      "time": "4:04",
+      "text": "تەنها یەک یاساش هەیە: تەنها خۆت دەتوانیت کلیلەکەی خۆت بسووڕێنیت. بەڵام شتە سەیرەکە ئەمەیە: کەس نازانێت کێ قفڵەکانی دروست کردووە."
+    },
+    {
+      "time": "4:12",
+      "text": "ئەوان پێش شارەکە لێرە بوون. ئەی من؟"
+    },
+    {
+      "time": "4:15",
+      "text": "کە بووم بە دە ساڵ، شارەوان کلیلێکی ئاسنی بچووکی پێدام، کە کۆگای گسکەکەی ناو دیواری قەڵاکەی دەکردەوە."
+    },
+    {
+      "time": "4:21",
+      "text": "لە ناوەوە سێ گسک و سەتڵێک و کەمێک هەوای سارد هەیە. کۆگاکە هەمیشە ساردە، تەنانەت لە هاوینیشدا."
+    },
+    {
+      "time": "4:28",
+      "text": "Nell هێندە پێکەنی کلیلە زێڕەکەی لە دەست کەوتە خوارەوە. ئەو پێم دەڵێت Mop، و ئێستا هەمووان پێم دەڵێن Mop."
+    },
+    {
+      "time": "4:35",
+      "text": "تەنها سەیر بکەن چۆن هەموو شتێک بە جوانی بەیەکەوە بەستراوەتەوە. ئەوەش هەموو کارەکە بوو."
+    },
+    {
+      "time": "4:41",
+      "text": "ئێمە Claudeـمان بەکارهێنا بۆ پەرەپێدانی چیرۆکەکە، ElevenLabs بۆ دروستکردنی دەنگەکە، و بەهرەی ئەنیمەیشنیش بۆ ئەوەی هەموو شتێک بکەین بە ڤیدیۆیەکی تەواوی Roblox."
+    },
+    {
+      "time": "4:50",
+      "text": "ئەگەر حەز دەکەیت بزانیت چۆن ئەم ڤیدیۆیەم دروست کردووە، سەیری ڤیدیۆکەی ترم بکە کە نیشان دەدات چۆن Claude دەکەیت بە دیزاینەری جوڵە."
+    },
+    {
+      "time": "4:56",
+      "text": "ئەگەر ئەم فێرکارییە بۆت بەسوود بوو، لایک و سەبسکرایب بکە بۆ فێرکاری زیاتری زیرەکی دەستکرد."
+    },
+    {
+      "time": "5:01",
+      "text": "لە کۆمێنتەکان پێم بڵێ حەز دەکەیت لە ڤیدیۆی داهاتوودا چی ببینیت."
+    }
+  ]
+}
